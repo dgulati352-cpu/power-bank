@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Obsidian Volt - The ultimate high-tech, aerospace-grade graphene 140W powerbank. 25,000mAh solid-state cells with OLED telemetry display and triple-device charging.">
+  <title>Obsidian Volt | The Ultimate Graphene Powerbank</title>
+  
+  <!-- Preconnect and Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       Header & Navigation Bar (Pure CSS mobile menu)
+       ========================================================================== -->
+  <input type="checkbox" id="menu-toggle-checkbox" class="menu-toggle-checkbox">
+  
+  <header class="header" id="navbar">
+    <div class="container">
+      <a href="#hero" class="logo" id="nav-logo">
+        <i class="fa-solid fa-bolt-lightning"></i>
+        <span>Obsidian</span><span class="logo-volt">Volt</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#simulator" class="nav-link">Simulator</a>
+        <a href="#hotspots" class="nav-link">Architecture</a>
+        <a href="#specs" class="nav-link">Specifications</a>
+        <a href="#buy" class="nav-link">Reserve</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <a href="#buy" class="btn btn-outline" id="nav-btn-secondary">Pre-Order</a>
+        <a href="#simulator" class="btn btn-primary" id="nav-btn-primary">Try Sim ⚡</a>
+      </div>
+      
+      <!-- Mobile menu trigger labels point to checkbox -->
+      <label for="menu-toggle-checkbox" class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+        <i class="fa-solid fa-bars menu-open-icon"></i>
+        <i class="fa-solid fa-xmark menu-close-icon"></i>
+      </label>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         Hero Section
+         ========================================================================== -->
+    <section class="hero" id="hero">
+      <div class="hero-glow-bg"></div>
+      <div class="hero-glow-bg-left"></div>
+      
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-tagline" id="hero-tag">
+            <i class="fa-solid fa-atom"></i> Graphene Battery Tech
+          </div>
+          
+          <h1 class="hero-title" id="main-heading">
+            Unleash the <br>
+            <span class="text-gradient">Dark Energy</span>
+          </h1>
+          
+          <p class="hero-description" id="main-subheading">
+            Meet the <strong>Obsidian Volt</strong>—a high-tech, aerospace-grade carbon & graphene power vault engineered for absolute performance. Power your laptop, phone, and peripherals with 140W bi-directional speed.
+          </p>
+          
+          <div class="hero-actions">
+            <a href="#buy" class="btn btn-primary" id="hero-cta-buy">Reserve Obsidian - $139</a>
+            <a href="#simulator" class="btn btn-outline" id="hero-cta-sim">Interactive Simulator</a>
+          </div>
+          
+          <div class="hero-stats">
+            <div class="stat-item" id="stat-power">
+              <h3>140W</h3>
+              <p>PD 3.1 Hyper-Charging</p>
+            </div>
+            <div class="stat-item" id="stat-capacity">
+              <h3>25K</h3>
+              <p>mAh Graphene Cells</p>
+            </div>
+            <div class="stat-item" id="stat-ports">
+              <h3>3x</h3>
+              <p>Multi-Device Ports</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="hero-visual-wrapper">
+          <div class="hero-visual-glow"></div>
+          
+          <!-- Hover-interactive Hero Casing -->
+          <div class="hero-visual" id="hero-product-shot">
+            <img src="assets/hero.png" alt="Obsidian Volt premium carbon fiber and matte-black graphene powerbank showcasing a glowing OLED charging screen status.">
+          </div>
+          
+          <!-- Premium Floating Badge 1 -->
+          <div class="floating-badge badge-1" id="badge-mac">
+            <div class="badge-icon">
+              <i class="fa-solid fa-laptop"></i>
+            </div>
+            <div class="badge-info">
+              <h4>MacBook Pro 16"</h4>
+              <p>0 to 50% in 28 mins</p>
+            </div>
+          </div>
+          
+          <!-- Premium Floating Badge 2 -->
+          <div class="floating-badge badge-2" id="badge-faa">
+            <div class="badge-icon purple">
+              <i class="fa-solid fa-plane"></i>
+            </div>
+            <div class="badge-info">
+              <h4>98.9Wh Rated</h4>
+              <p>100% FAA Approved Flight Safe</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Core Features Grid Section
+         ========================================================================== -->
+    <section class="section-padding" id="features">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <span class="section-sub">Engineered Mastery</span>
+          <h2 class="section-title">Futuristic Core Specs</h2>
+          <p class="section-desc">Designed to solve energy anxiety. The Obsidian Volt merges hyper-speed power electronics with extreme longevity.</p>
+        </div>
+        
+        <div class="features-grid">
+          <!-- Card 1 -->
+          <div class="glass-card feature-card" id="feature-1">
+            <div class="feature-card-glow"></div>
+            <div class="feature-icon-box">
+              <i class="fa-solid fa-bolt"></i>
+            </div>
+            <h3>140W Graphene Charging</h3>
+            <p>Utilizes bleeding-edge Power Delivery (PD) 3.1 standards, sending up to 140W bi-directional power over a single USB-C cable. Perfect for professional workstations.</p>
+          </div>
+          
+          <!-- Card 2 -->
+          <div class="glass-card feature-card" id="feature-2">
+            <div class="feature-card-glow"></div>
+            <div class="feature-icon-box">
+              <i class="fa-solid fa-satellite-dish"></i>
+            </div>
+            <h3>OLED Telemetry Console</h3>
+            <p>Ditch unreliable blinking lights. Real-time system telemetry reports current power rates, remaining charge time down to the minute, health index, and temperature status.</p>
+          </div>
+          
+          <!-- Card 3 -->
+          <div class="glass-card feature-card" id="feature-3">
+            <div class="feature-card-glow"></div>
+            <div class="feature-icon-box">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3>25,000mAh Cryo Cells</h3>
+            <p>Solid-state composite graphene cell architecture delivers dense, stable power under extreme scenarios, maintaining safety standard compliance under 100Wh thresholds.</p>
+          </div>
+          
+          <!-- Card 4 -->
+          <div class="glass-card feature-card" id="feature-4">
+            <div class="feature-card-glow"></div>
+            <div class="feature-icon-box">
+              <i class="fa-solid fa-snowflake"></i>
+            </div>
+            <h3>Active Cooling Mesh</h3>
+            <p>Industrial thermal performance featuring a full structural graphene dissipation sheet. Keeps the external shell ice cold (under 38°C) even when under peak load.</p>
+          </div>
+          
+          <!-- Card 5 -->
+          <div class="glass-card feature-card" id="feature-5">
+            <div class="feature-card-glow"></div>
+            <div class="feature-icon-box">
+              <i class="fa-solid fa-shuffle"></i>
+            </div>
+            <h3>Triple Smart Allocation</h3>
+            <p>Equipped with 2x bi-directional USB-C ports and 1x QC USB-A. Intelligent power-splitting algorithm automatically balances outputs based on connected devices.</p>
+          </div>
+          
+          <!-- Card 6 -->
+          <div class="glass-card feature-card" id="feature-6">
+            <div class="feature-card-glow"></div>
+            <div class="feature-icon-box">
+              <i class="fa-solid fa-rotate"></i>
+            </div>
+            <h3>4x Battery Lifecycle</h3>
+            <p>Regular lithium banks lose efficiency after 500 charge cycles. Graphene-enhanced structures guarantee 2000+ full charging cycles before health drops below 85%.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Interactive Charging Simulator (Pure CSS tabs & updates)
+         ========================================================================== -->
+    <section class="section-padding simulator-section" id="simulator">
+      <!-- Hidden Selector Radios placed at the top of the component -->
+      <input type="radio" name="sim-device" id="sim-macbook" class="sim-radio" checked>
+      <input type="radio" name="sim-device" id="sim-iphone" class="sim-radio">
+      <input type="radio" name="sim-device" id="sim-ipad" class="sim-radio">
+      <input type="radio" name="sim-device" id="sim-switch" class="sim-radio">
+
+      <div class="container">
+        <div class="section-title-wrapper">
+          <span class="section-sub">Experience Interactive Control</span>
+          <h2 class="section-title">Telemetry Simulator</h2>
+          <p class="section-desc">Select your primary daily gear using the tabs, and watch the Obsidian Volt balance and display standard telemetries instantly without a single line of JS.</p>
+        </div>
+        
+        <div class="glass-card simulator-container" id="sim-dashboard">
+          <div class="simulator-controls">
+            <!-- Tab selectors styled using Labels linked to our Radios -->
+            <div class="form-group">
+              <label>Select Device Category</label>
+              <div class="device-selector" id="device-tabs">
+                <label for="sim-macbook" class="device-tab tab-macbook">
+                  <i class="fa-solid fa-laptop"></i>
+                  <span>MacBook Pro</span>
+                </label>
+                <label for="sim-iphone" class="device-tab tab-iphone">
+                  <i class="fa-solid fa-mobile-screen-button"></i>
+                  <span>iPhone 15 Pro</span>
+                </label>
+                <label for="sim-ipad" class="device-tab tab-ipad">
+                  <i class="fa-solid fa-tablet-screen-button"></i>
+                  <span>iPad Pro</span>
+                </label>
+                <label for="sim-switch" class="device-tab tab-switch">
+                  <i class="fa-solid fa-gamepad"></i>
+                  <span>Nintendo Switch</span>
+                </label>
+              </div>
+            </div>
+            
+            <!-- Recalculated Output cards displayed via pure CSS sibling selectors -->
+            <div class="sim-spec-grid">
+              <div class="sim-spec-card" id="sim-spec-device">
+                <h5>Device Name</h5>
+                <p class="sim-data-val macbook-val">MacBook Pro 16"</p>
+                <p class="sim-data-val iphone-val">iPhone 15 Pro Max</p>
+                <p class="sim-data-val ipad-val">iPad Pro 12.9"</p>
+                <p class="sim-data-val switch-val">Nintendo Switch OLED</p>
+              </div>
+              <div class="sim-spec-card" id="sim-spec-time">
+                <h5>Average Charge Time</h5>
+                <p class="sim-data-val macbook-val">38 mins</p>
+                <p class="sim-data-val iphone-val">52 mins</p>
+                <p class="sim-data-val ipad-val">48 mins</p>
+                <p class="sim-data-val switch-val">70 mins</p>
+              </div>
+              <div class="sim-spec-card" id="sim-spec-speed">
+                <h5>Telemetry Power Output</h5>
+                <p class="sim-data-val macbook-val">140W Max (PD 3.1)</p>
+                <p class="sim-data-val iphone-val">27W Max (PD)</p>
+                <p class="sim-data-val ipad-val">45W Max (PD)</p>
+                <p class="sim-data-val switch-val">18W Max</p>
+              </div>
+              <div class="sim-spec-card" id="sim-spec-vault">
+                <h5>Obsidian Capacity Cost</h5>
+                <p class="sim-data-val macbook-val">68% / Full Charge</p>
+                <p class="sim-data-val iphone-val">14% / Full Charge</p>
+                <p class="sim-data-val ipad-val">32% / Full Charge</p>
+                <p class="sim-data-val switch-val">18% / Full Charge</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="simulator-display">
+            <!-- Fluid cyber battery render dynamically sized via CSS -->
+            <div class="cyber-battery-container" id="cyber-battery">
+              <div class="battery-charge-fluid" id="battery-fluid"></div>
+              
+              <div class="battery-percentage-overlay sim-data-val macbook-val">
+                80%
+                <span>Target Charge</span>
+              </div>
+              <div class="battery-percentage-overlay sim-data-val iphone-val">
+                95%
+                <span>Target Charge</span>
+              </div>
+              <div class="battery-percentage-overlay sim-data-val ipad-val">
+                70%
+                <span>Target Charge</span>
+              </div>
+              <div class="battery-percentage-overlay sim-data-val switch-val">
+                85%
+                <span>Target Charge</span>
+              </div>
+            </div>
+            
+            <div class="telemetry-tag" id="telemetry-badge">
+              <i class="fa-solid fa-atom"></i> Solid-State Telemetry
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Detailed Hotspots & Product Exploded View (Pure CSS radios)
+         ========================================================================== -->
+    <section class="section-padding lifestyle-section" id="hotspots">
+      <!-- Hidden Radios placed above the content -->
+      <input type="radio" name="hotspot-select" id="hotspot-radio-1" class="hotspot-radio" checked>
+      <input type="radio" name="hotspot-select" id="hotspot-radio-2" class="hotspot-radio">
+      <input type="radio" name="hotspot-select" id="hotspot-radio-3" class="hotspot-radio">
+      <input type="radio" name="hotspot-select" id="hotspot-radio-4" class="hotspot-radio">
+
+      <div class="container">
+        <div class="section-title-wrapper">
+          <span class="section-sub">Precision Engineering</span>
+          <h2 class="section-title">Anatomy of Obsidian</h2>
+          <p class="section-desc">Every layer of the Obsidian Volt is optimized for efficiency and protection. Tap or click on the hotspots of our product below to inspect the interior structure.</p>
+        </div>
+        
+        <div class="lifestyle-layout">
+          <!-- Interactive Visual Hotspots Casing using Labels linked to Radios -->
+          <div class="lifestyle-visual" id="exploded-view">
+            <img src="assets/lifestyle.png" alt="A premium lifestyle product shot of the Obsidian Volt powerbank sitting elegantly on a dark professional workspace next to high-end laptops and mobile phones.">
+            
+            <!-- Hotspot anchors as HTML Labels pointing to hidden radios -->
+            <label for="hotspot-radio-1" class="hotspot hotspot-1" aria-label="View OLED screen details"></label>
+            <label for="hotspot-radio-2" class="hotspot hotspot-2 hotspot-purple" aria-label="View Casing details"></label>
+            <label for="hotspot-radio-3" class="hotspot hotspot-3" aria-label="View Charging ports details"></label>
+            <label for="hotspot-radio-4" class="hotspot hotspot-4 hotspot-purple" aria-label="View Core cells details"></label>
+          </div>
+          
+          <!-- Dynamic Info Block displayed cleanly via CSS Sibling selectors -->
+          <div class="lifestyle-details">
+            <p class="hotspot-instruction">⚡ Click the glowing hotspot indicators on the product model to view detailed component specs.</p>
+            
+            <div class="glass-card hotspot-info-box" id="info-panel">
+              <!-- Content block 1 -->
+              <div class="hotspot-info-box-content hotspot-content-1">
+                <h4>⚡ OLED Smart Telemetry Panel</h4>
+                <p>An high-contrast digital display showing real-time charging rates (in and out wattage), calculated battery time remaining, internal temperature safety flags, and smart cell health percentage.</p>
+              </div>
+              
+              <!-- Content block 2 -->
+              <div class="hotspot-info-box-content hotspot-content-2">
+                <h4>💎 Military-Grade Obsidian Shell</h4>
+                <p>Crafted with aerospace-grade composite carbon-fiber fused with textured obsidian micro-crystals. Scratch-resistant, cool to the touch, and designed to withstand drops up to 10 feet.</p>
+              </div>
+              
+              <!-- Content block 3 -->
+              <div class="hotspot-info-box-content hotspot-content-3">
+                <h4>🔌 Triple Hyper-Output Ports (140W Max)</h4>
+                <p>Armed with dual bi-directional 140W USB-C Power Delivery 3.1 ports and a standalone 22.5W QC USB-A port. Easily powers a 16-inch MacBook Pro, an iPad, and an iPhone simultaneously.</p>
+              </div>
+              
+              <!-- Content block 4 -->
+              <div class="hotspot-info-box-content hotspot-content-4">
+                <h4>🔋 Solid-State Graphene Core Cells</h4>
+                <p>25,000mAh dense carbon-graphene composite battery array. Graphene provides up to 5x higher thermal conductivity, remaining icy cool (under 38°C) even under full continuous output loads.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Detailed Specifications & Comparison
+         ========================================================================== -->
+    <section class="section-padding specs-section" id="specs">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <span class="section-sub">Outperforming the Benchmarks</span>
+          <h2 class="section-title">Comparative Telemetry</h2>
+          <p class="section-desc">See how the solid-state graphene core of the Obsidian Volt compares directly to outdated standard backup power options.</p>
+        </div>
+        
+        <div class="comparison-table-wrapper">
+          <table class="comparison-table" id="comparison-table">
+            <thead>
+              <tr>
+                <th>Technical Dimension</th>
+                <th class="col-volt spec-header">Obsidian Volt</th>
+                <th>Standard Powerbank</th>
+                <th>Generic Competitors</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="highlight-row">
+                <td class="col-product">Battery Base Cell</td>
+                <td class="col-volt">Graphene-Lithium Composite</td>
+                <td>Standard Lithium-Ion</td>
+                <td>Recycled Polymer Li-Po</td>
+              </tr>
+              <tr>
+                <td class="col-product">Max Output Power</td>
+                <td class="col-volt">140W USB-C PD 3.1</td>
+                <td>20W USB-C PD 2.0</td>
+                <td>65W Shared max output</td>
+              </tr>
+              <tr class="highlight-row">
+                <td class="col-product">Charging Speed (MacBook)</td>
+                <td class="col-volt">38 mins (0 to 100%)</td>
+                <td>Unsupported (Insufficient W)</td>
+                <td>120 mins (0 to 100%)</td>
+              </tr>
+              <tr>
+                <td class="col-product">Shell Cooling Profile</td>
+                <td class="col-volt">Passive Graphene (Under 38°C)</td>
+                <td>Plastic Insulation (Over 52°C)</td>
+                <td>Standard Aluminum (Over 47°C)</td>
+              </tr>
+              <tr class="highlight-row">
+                <td class="col-product">Lifespan Cycle Count</td>
+                <td class="col-volt">2000+ Cycles (To 85% Health)</td>
+                <td>300 Cycles (To 70% Health)</td>
+                <td>500 Cycles (To 75% Health)</td>
+              </tr>
+              <tr>
+                <td class="col-product">OLED Smart Display</td>
+                <td class="col-volt"><i class="fa-solid fa-circle-check status-check"></i> Included telemetry</td>
+                <td><i class="fa-solid fa-circle-xmark status-cross"></i> 4 LEDs dots only</td>
+                <td><i class="fa-solid fa-circle-xmark status-cross"></i> Simple numeric display</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Pre-Order Configurator & Purchase Section (Pure CSS dynamic pricing)
+         ========================================================================== -->
+    <section class="section-padding buy-section" id="buy">
+      <!-- Hidden Casing Options Radios -->
+      <input type="radio" name="casing-color" id="casing-black" class="casing-radio" checked>
+      <input type="radio" name="casing-color" id="casing-titanium" class="casing-radio">
+
+      <!-- Hidden Premium Cable Option Checkbox -->
+      <input type="checkbox" id="premium-cable" class="cable-checkbox">
+
+      <div class="container">
+        <div class="section-title-wrapper">
+          <span class="section-sub">Secure Early-Bird Reservation</span>
+          <h2 class="section-title">Reserve Obsidian Volt</h2>
+          <p class="section-desc">Reserve your limited-run Obsidian Volt today. Ships globally with carbon-neutral transit packaging, high-speed cables, and a lifetime performance guarantee.</p>
+        </div>
+        
+        <div class="buy-grid">
+          <!-- Left side Perks -->
+          <div class="checkout-perks">
+            <div class="perk-item">
+              <div class="perk-icon">
+                <i class="fa-solid fa-shield-heart"></i>
+              </div>
+              <div class="perk-info">
+                <h4>Lifetime Vault Warranty</h4>
+                <p>If your graphene core cells drop below 80% health within the lifetime of the product, we replace it completely free of charge.</p>
+              </div>
+            </div>
+            
+            <div class="perk-item">
+              <div class="perk-icon">
+                <i class="fa-solid fa-truck-fast"></i>
+              </div>
+              <div class="perk-info">
+                <h4>Global Climate-Neutral Shipping</h4>
+                <p>Dispatched from carbon-neutral logistics centers in fully recycled fiber packaging. Arrives within 3-5 business days.</p>
+              </div>
+            </div>
+            
+            <div class="perk-item">
+              <div class="perk-icon">
+                <i class="fa-solid fa-boxes-packing"></i>
+              </div>
+              <div class="perk-info">
+                <h4>Carbon-Braided Premium Kit</h4>
+                <p>Every pre-order includes our velvet travel utility sleeve, a travel adapter kit, and a dual-shielded carbon cable wrapper tie.</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Right side Interactive configurator form -->
+          <div class="glass-card checkout-card" id="preorder-checkout">
+            <form action="#" method="get">
+              <!-- Color picker customizer -->
+              <div class="form-group">
+                <label>Select Obsidian Casing</label>
+                <div class="customizer-options">
+                  <label for="casing-black" class="color-option" id="color-opt-black">
+                    <div class="color-circle color-volt-black"></div>
+                    <div class="option-details">
+                      <h5>Obsidian Black</h5>
+                      <p>Matte Textured Carbon</p>
+                    </div>
+                  </label>
+                  <label for="casing-titanium" class="color-option" id="color-opt-titanium">
+                    <div class="color-circle color-titanium-ash"></div>
+                    <div class="option-details">
+                      <h5>Titanium Ash</h5>
+                      <p>Satin Space Grey</p>
+                    </div>
+                  </label>
+                </div>
+              </div>
+              
+              <!-- Custom laser engraving input -->
+              <div class="form-group">
+                <label for="engraving-text">Custom Engraving (Optional & Free)</label>
+                <input type="text" id="engraving-text" class="text-input" placeholder="Type text to laser-etch on shell (max 20 characters)" maxlength="20">
+              </div>
+              
+              <!-- Checkbox accessory addon (Linked to hidden premium-cable checkbox) -->
+              <div class="form-group">
+                <label for="premium-cable" class="checkbox-group" id="addon-cable-wrapper">
+                  <span class="checkbox-custom">
+                    <i class="fa-solid fa-check"></i>
+                  </span>
+                  <span class="checkbox-label">Add 240W Braided Carbon USB-C Cable (1.5m) [+$19.00]</span>
+                </label>
+              </div>
+              
+              <!-- Customer details -->
+              <div class="form-group">
+                <label for="customer-email">Delivery Notification Email</label>
+                <input type="email" id="customer-email" class="text-input" placeholder="enter your email address" required>
+              </div>
+              
+              <!-- Checkout summary dynamically calculated via CSS sibling selectors -->
+              <div class="checkout-summary" id="price-card">
+                <div class="summary-row">
+                  <span>1x Obsidian Vault Graphene Bank</span>
+                  <span id="summary-base">$139.00</span>
+                </div>
+                <div class="summary-row" id="summary-addon-row">
+                  <span>1x 240W Braided Carbon Cable Addon</span>
+                  <span id="summary-addon">+$19.00</span>
+                </div>
+                <div class="summary-row">
+                  <span>Shipping & Delivery Insurance</span>
+                  <span class="text-gradient-cyan">FREE</span>
+                </div>
+                <div class="summary-row total" id="total-standard">
+                  <span>Estimated Total</span>
+                  <span>$139.00</span>
+                </div>
+                <div class="summary-row total" id="total-addon">
+                  <span>Estimated Total</span>
+                  <span>$158.00</span>
+                </div>
+              </div>
+              
+              <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 2rem;" id="checkout-btn">
+                Confirm Pre-Order Reservation <i class="fa-solid fa-arrow-right-long" style="margin-left: 0.5rem;"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         FAQ Accordions Section (Pure HTML details summary)
+         ========================================================================== -->
+    <section class="section-padding faq-section" id="faq">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <span class="section-sub">Clearing the Doubts</span>
+          <h2 class="section-title">Telemetry & Physics FAQ</h2>
+          <p class="section-desc">Get the breakdown on safety, compliance, charging standards, and shipping timelines for the Obsidian Volt launch.</p>
+        </div>
+        
+        <div class="faq-list">
+          <!-- FAQ 1 -->
+          <details class="faq-item" id="faq-1" open>
+            <summary class="faq-question">
+              <h4>Is Obsidian Volt airline safe and compliance approved?</h4>
+              <div class="faq-icon-wrapper">
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+            </summary>
+            <div class="faq-answer-content">
+              Yes, absolutely. The Obsidian Volt is rated at exactly 98.9 Watt-hours (Wh), which falls just under the strict 100Wh threshold mandated by the Federal Aviation Administration (FAA) and international flight regulations. You can carry it in your cabin hand luggage without needing special declarations.
+            </div>
+          </details>
+          
+          <!-- FAQ 2 -->
+          <details class="faq-item" id="faq-2">
+            <summary class="faq-question">
+              <h4>What makes Graphene batteries superior to standard lithium-ion?</h4>
+              <div class="faq-icon-wrapper">
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+            </summary>
+            <div class="faq-answer-content">
+              Standard lithium batteries suffer from high internal resistance, which builds up damaging heat during high-speed charging. Graphene batteries mix graphene carbon nanoparticles directly into the lithium cathodes, which lowers resistance dramatically, boosts energy transfer speed up to 140W, holds cool operating temperatures, and expands total battery lifespan to over 2,000 charge cycles (compared to 500 in regular banks).
+            </div>
+          </details>
+          
+          <!-- FAQ 3 -->
+          <details class="faq-item" id="faq-3">
+            <summary class="faq-question">
+              <h4>Can I charge three devices at the same time?</h4>
+              <div class="faq-icon-wrapper">
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+            </summary>
+            <div class="faq-answer-content">
+              Yes. Obsidian Volt includes an onboard dynamic smart allocation chipset. When 3 devices are connected simultaneously, it intelligently distributes the wattage (e.g., 65W to USB-C1, 45W to USB-C2, and 22.5W to USB-A) to ensure each device charges safely at its maximum supported standard speed.
+            </div>
+          </details>
+          
+          <!-- FAQ 4 -->
+          <details class="faq-item" id="faq-4">
+            <summary class="faq-question">
+              <h4>Does it support low-power charging for smart accessories?</h4>
+              <div class="faq-icon-wrapper">
+                <i class="fa-solid fa-chevron-down"></i>
+              </div>
+            </summary>
+            <div class="faq-answer-content">
+              Yes. Standard powerbanks often turn off automatically if the current draw is too low (like when charging AirPods or smartwatches). The Obsidian Volt features a dedicated trickle-charge mode. Double-press the power button on the side to lock the telemetry chipset into accessory mode for stable low-power output.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Testimonials Section
+         ========================================================================== -->
+    <section class="section-padding" id="testimonials">
+      <div class="container">
+        <div class="section-title-wrapper">
+          <span class="section-sub">Tested by Professionals</span>
+          <h2 class="section-title">Powering Creators</h2>
+          <p class="section-desc">Read reviews from engineers, travelers, and remote workers who have pushed the telemetry limits of Obsidian Volt.</p>
+        </div>
+        
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <div class="glass-card testimonial-card" id="test-card-1">
+            <div class="testimonial-content">
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "As a remote software developer traveling constantly, finding a bank that can sustain my MacBook Pro at full 140W load without turning into a stovetop was impossible until I got the Obsidian. Literally changes how I work."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <div class="avatar-fallback" style="background:#0a0a0c; width:100%; height:100%; display:flex; align-items:center; justify-content:center; font-weight:bold; color:var(--accent-cyan)">ML</div>
+              </div>
+              <div class="author-info">
+                <h4>Marcus Vance</h4>
+                <p>Senior Systems Architect</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonial 2 -->
+          <div class="glass-card testimonial-card" id="test-card-2">
+            <div class="testimonial-content">
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "The OLED smart display makes standard power indicators look prehistoric. Knowing exactly how many minutes are left until full charge removes all battery anxiety. Built like a brick, gorgeous matte finish."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <div class="avatar-fallback" style="background:#0a0a0c; width:100%; height:100%; display:flex; align-items:center; justify-content:center; font-weight:bold; color:var(--accent-cyan)">EK</div>
+              </div>
+              <div class="author-info">
+                <h4>Elena Rostova</h4>
+                <p>Tech Journalist & Filmmaker</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Testimonial 3 -->
+          <div class="glass-card testimonial-card" id="test-card-3">
+            <div class="testimonial-content">
+              <div class="testimonial-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-text">
+                "We film outdoor content in extreme weather conditions. Standard powerpacks usually freeze up or drain instantly. The Graphene cells on the Obsidian Volt maintained safe and stable performance under 0°C flawlessly."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">
+                <div class="avatar-fallback" style="background:#0a0a0c; width:100%; height:100%; display:flex; align-items:center; justify-content:center; font-weight:bold; color:var(--accent-cyan)">JP</div>
+              </div>
+              <div class="author-info">
+                <h4>Jared Pines</h4>
+                <p>Outdoor Video Director</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       Footer Section
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo-desc">
+          <a href="#hero" class="logo">
+            <i class="fa-solid fa-bolt-lightning"></i>
+            <span>Obsidian</span><span class="logo-volt">Volt</span>
+          </a>
+          <p class="footer-desc">
+            Pushing the limits of portable energy with advanced solid-state solid carbon graphene cells, high-wattage power delivery chips, and real-time telemetry control.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon" aria-label="Twitter Page"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-icon" aria-label="Instagram Page"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon" aria-label="YouTube Page"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" class="social-icon" aria-label="Discord Server"><i class="fa-brands fa-discord"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <div class="footer-link-list">
+            <a href="#features">Key Features</a>
+            <a href="#simulator">Charging Sim</a>
+            <a href="#hotspots">Interior Tech</a>
+            <a href="#specs">Specifications</a>
+          </div>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Support</h4>
+          <div class="footer-link-list">
+            <a href="#faq">Compliance FAQ</a>
+            <a href="#">Shipping Policy</a>
+            <a href="#">Warranty Claim</a>
+            <a href="#">Contact Engineering</a>
+          </div>
+        </div>
+        
+        <div class="footer-newsletter">
+          <h4>Stay Charged</h4>
+          <p class="newsletter-desc">Subscribe to the VIP newsletter to get early dispatch notifications and exclusive accessory discounts.</p>
+          <form class="newsletter-form" action="#" method="get">
+            <input type="email" class="newsletter-input" placeholder="Your best email" required aria-label="Email address for newsletter sign-up">
+            <button type="submit" class="newsletter-btn" aria-label="Subscribe newsletter button">
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Obsidian Volt Inc. All energy reserves reserved.</p>
+        <div class="footer-legal-links">
+          <a href="#">Privacy Agreement</a>
+          <a href="#">Terms of Energy Use</a>
+          <a href="#">Patent Telemetry</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
